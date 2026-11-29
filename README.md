@@ -125,7 +125,7 @@ Plan a trip from Bengaluru to Mysore, Wayanad and Coonoor for 4 travellers. Our 
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone [YOUR_GITHUB_REPOSITORY_URL](https://github.com/AayuCoder-coding/SmartTrip_AI.git)
 cd SmartTrip_AI
 ```
 
