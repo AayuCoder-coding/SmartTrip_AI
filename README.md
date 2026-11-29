@@ -102,23 +102,11 @@ Plan a trip from Bengaluru to Mysore, Wayanad and Coonoor for 4 travellers. Our 
 
 **Expected budget calculation:**
 
-- Budget per person: ₹4,250
-- Number of travellers: 4
-- Total group budget: ₹17,000
-- Initial sample plan: ₹23,000
-- Replanned sample plan: ₹17,000
-- Replanning performed: Yes
-- Budget validation: Passed
+<img width="524" height="172" alt="image" src="https://github.com/user-attachments/assets/4f72bb88-003c-4f3a-932e-da5a50fe2ab6" />
+<img width="508" height="433" alt="image" src="https://github.com/user-attachments/assets/4da3d66e-1e78-4ab3-a707-06fe8e6688ba" />
+<img width="523" height="103" alt="image" src="https://github.com/user-attachments/assets/90b64a7e-0f51-402e-9475-7112a0146fbd" />
+<img width="518" height="247" alt="image" src="https://github.com/user-attachments/assets/5a89078f-849a-43a3-b9f1-264ec8b7461b" />
 
-### Sample final cost breakdown
-
-| Category | Initial Plan | Replanned Plan |
-|---|---:|---:|
-| Hotel | ₹8,000 | ₹5,000 |
-| Transport | ₹8,000 | ₹6,000 |
-| Food | ₹4,000 | ₹3,500 |
-| Activities | ₹3,000 | ₹2,500 |
-| **Total** | **₹23,000** | **₹17,000** |
 
 ## 7. Installation and Setup
 
